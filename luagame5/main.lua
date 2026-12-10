@@ -41,11 +41,22 @@ function love.draw()
 end
 
 function love.mousepressed(x, y, button)
-    
+    if button == 1 then
+        local dx = mouse.x - circle.x
+        local dy = mouse.y - circle.y
+
+        local dist = math.sqrt(dx * dx + dy * dy)
+
+        if dist <= circle.r then
+            circle.mode = "fill"
+        end
+    end
 end
 
 function love.mousereleased(x, y, button)
-    
+    if button == 1 then
+        circle.mode = "line"
+    end
 end
 
 function love.keypressed(key)
