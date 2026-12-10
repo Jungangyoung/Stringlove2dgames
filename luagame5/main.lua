@@ -5,7 +5,7 @@ function love.load()
 
     circle = {}
     circle.x, circle.y = 200, 300
-    circle.r = 50
+    circle.r = 25
     circle.speed = 100
 end
 
