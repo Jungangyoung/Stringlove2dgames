@@ -14,3 +14,7 @@ f1 : save game data then restart the game
 f2 : remove the game savedata then restart the game
 
 esc: exit the game
+
+29.12.26
+
+learning lua features, fantastic, highly modified and abstracted the c!
