@@ -15,6 +15,10 @@ f2 : remove the game savedata then restart the game
 
 esc: exit the game
 
+1.1.27
+
+do platformer tests.
+
 29.12.26
 
 learning lua features, fantastic, highly modified and abstracted the c!
