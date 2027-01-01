@@ -19,6 +19,8 @@ esc: exit the game
 
 do platformer tests.
 
+Learning Collisioncheck! new and old!
+
 29.12.26
 
 learning lua features, fantastic, highly modified and abstracted the c!
