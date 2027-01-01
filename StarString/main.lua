@@ -233,8 +233,11 @@ function love.draw()
 
 
     if debug then
-        -- Debug hitbox
-        love.graphics.setColor(1, 0, 0)
+
+        --HITBOX--
+
+        -- Debug player
+        love.graphics.setColor(1, 1, 1)
 
         love.graphics.rectangle(
             "line",
@@ -244,6 +247,19 @@ function love.draw()
             player.hitbox.height
         )
 
+        love.graphics.setColor(1, 1, 1)
+
+        -- Debug tile
+        love.graphics.setColor(0, 1, 0)
+        for _, tile in ipairs(platform.tiles) do
+            love.graphics.rectangle(
+                "line",
+                tile.x,
+                tile.y,
+                tile.width,
+                tile.height
+            )
+        end
         love.graphics.setColor(1, 1, 1)
     end
 end
