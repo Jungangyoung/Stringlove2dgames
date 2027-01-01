@@ -1,4 +1,4 @@
-# love2dtests
+# StarString
 just random things...
 
 --controls to lua game 1
