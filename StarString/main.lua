@@ -18,7 +18,7 @@ function love.load()
     player.height = player.image:getHeight() * player.scale
 
     player.x = w / 2 - player.width / 2
-    player.y = 0
+    player.y = -player.height
 
     player.speed = 300
     player.gravity = 1000
@@ -154,7 +154,8 @@ function love.update(dt)
             -- Landing on top
             if player.y_velocity > 0 and
                old_bottom <= tile.y and
-               new_bottom >= tile.y then
+               new_bottom >= tile.y 
+               then
 
                 player.y =
                     tile.y -
@@ -167,7 +168,8 @@ function love.update(dt)
             -- Hitting underside
             elseif player.y_velocity < 0 and
                    old_top >= tile.y + tile.height and
-                   new_top <= tile.y + tile.height then
+                   new_top <= tile.y + tile.height 
+                   then
 
                 player.y =
                     tile.y + tile.height -
