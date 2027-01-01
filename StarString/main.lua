@@ -40,9 +40,9 @@ function love.load()
         (player.height - player.hitbox.height) / 2
 
     -- Generate platform tiles
-    for i = 0, math.floor(h / player.height) do
+    for i = 0, math.floor(h / player.height) - 1 do
 
-        for j = 0, math.floor(w / player.width) do
+        for j = 0, math.floor(w / player.width) - 1 do
 
             if chance(0.5) then
 
